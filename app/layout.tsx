@@ -61,6 +61,11 @@ export default function RootLayout({
           dark:text-zinc-100
         `}
       >
+        {/* Google Analytics */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-VK4N8941BP"
+          strategy="afterInteractive"
+        />
         {/* Google AdSense */}
         <Script
           async
