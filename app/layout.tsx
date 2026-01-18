@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "./components/Header";
@@ -60,6 +61,14 @@ export default function RootLayout({
           dark:text-zinc-100
         `}
       >
+        {/* Google AdSense */}
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8552731315210598"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
+
         {/* Header */}
         <Header />
 
