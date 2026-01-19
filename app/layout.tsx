@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
@@ -91,7 +92,8 @@ export default function RootLayout({
         >
           {children}
         </main>
-
+        {/* Vercel Analytics */}
+        <Analytics />
         {/* Footer */}
         <Footer />
       </body>
